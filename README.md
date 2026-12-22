@@ -3,14 +3,14 @@
 Claude Code と Codex の「教科書」と、Anthropic・OpenAI の公式ブログをまとめた「ブログ」のスライドです。
 `agent-morning-slides.zip` を開くと、そのままブラウザで見られる HTML が入っています。
 
-更新した日：2026-12-10
+更新した日：2026-12-23
 
-## 中身（26ファイル）
+## 中身（30ファイル）
 | ファイル | 内容 |
 |---|---|
 | index.html | 目次 |
-| cc-ch1〜7.html | Claude Code の教科書（全7章） |
-| cx-ch1〜7.html | Codex の教科書（全7章） |
+| cc-ch1〜9.html | Claude Code の教科書（全9章） |
+| cx-ch1〜9.html | Codex の教科書（全9章） |
 | ab-ch1〜5.html・ab-news.html | Anthropic ブログ ①〜⑤と新着 |
 | oa-ch1〜4.html・oa-news.html | OpenAI ブログ ①〜④と新着 |
 
